@@ -1,0 +1,25 @@
+schema: spec-driven
+
+context: |
+  Idioma: Escrever todos os artefatos, propostas, specs e tarefas em português (pt-BR).
+  Domínio: Jogo web estilo "Save One Song" focado em louvores e música gospel brasileira.
+  Regra de negócio central: As rodadas seguem uma progressão histórica com quantidade dinâmica de músicas por período (4 hinos clássicos pré-1970, 2 músicas em 1970–1974, 3 em 1975–1979, 4 em 1980–1984, 6 em 1985–1989 e 8 de 1990 em diante).
+  Stack:
+    - Front-end: React + Tailwind CSS (a grade de cards deve ser responsiva para acomodar de 2 a 8 opções por rodada)
+    - Back-end: Node.js + Express
+    - Banco de dados: PostgreSQL (o schema não deve fixar um limite estático de faixas por rodada/ano)
+
+rules:
+  proposal:
+    - Manter as propostas objetivas e sempre explicitar o que está fora de escopo
+  tasks:
+    - Quebrar as tarefas em etapas pequenas, atômicas e testáveis
+
+operations:
+  apply:
+    guidance:
+      - Validar as migrations e queries SQL no PostgreSQL antes de concluir a tarefa
+      - Garantir que os endpoints Express retornem contratos JSON consistentes para o front-end React
+  archive:
+    guidance:
+      - Apresentar um resumo curto das mudanças implementadas antes de finalizar
